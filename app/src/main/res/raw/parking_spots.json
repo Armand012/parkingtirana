@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Kavaja Street",
+    "latitude": 41.3235,
+    "longitude": 19.8087,
+    "description": "Free street parking near Kavaja Street; limited spots available so arriving early is recommended."
+  },
+  {
+    "name": "Air Albania Stadium",
+    "latitude": 41.3184,
+    "longitude": 19.8239,
+    "description": "Large parking area around Air Albania Stadium; free during non-event days."
+  },
+  {
+    "name": "Artificial Lake of Tirana",
+    "latitude": 41.31278,
+    "longitude": 19.82222,
+    "description": "Parking near the Artificial Lake of Tirana; free parking along the lakeside."
+  },
+  {
+    "name": "Zoo Park",
+    "latitude": 41.307806,
+    "longitude": 19.809389,
+    "description": "Public parking near the Zoo Park; free but limited; avoid peak hours."
+  },
+  {
+    "name": "Toptani Shopping Center",
+    "latitude": 41.32702,
+    "longitude": 19.82269,
+    "description": "Parking near Toptani Shopping Center; public spaces; may be busy at midday."
+  }
+]

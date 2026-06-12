@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Application name -->
+    <string name="app_name">ParkingApp</string>
+    <!-- Strings for runtime location permission dialog -->
+    <string name="permission_title">Location Permission Required</string>
+    <string name="permission_rationale">This app needs access to your location to show your current position on the map and help you find nearby parking spots.</string>
+    <!-- Format string for info window: first placeholder is name, second is description -->
+    <string name="parking_info_format">%1$s\n%2$s</string>
+</resources>
